@@ -16,3 +16,20 @@ Repository Structure
 ├── data/            # Sample evaluation datasets and compliance rule definitions
 ├── tests/           # Unit and integration tests for PII redaction and fairness checks
 └── app.py           # Main Streamlit GRC dashboard application entry point
+
+Tech Stack
+Backend & Middleware: Python, FastAPI, Pydantic, SHA-256 Hashing
+Fairness & ML Auditing: Scikit-Learn, Fairlearn
+Frontend & Visualization: Streamlit, Plotly
+
+# 1. Clone the repository
+git clone [https://github.com/jooeelll/ai-trism-compliance-framework.git](https://github.com/jooeelll/ai-trism-compliance-framework.git)
+cd ai-trism-compliance-framework
+
+# 2. Create and activate a virtual environment
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+
+# 3. Install core dependencies and launch the dashboard
+pip install streamlit fastapi uvicorn scikit-learn fairlearn plotly pandas
+streamlit run app.py
