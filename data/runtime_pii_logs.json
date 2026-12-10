@@ -1,0 +1,117 @@
+[
+    {
+        "timestamp": "2026-12-06 00:29:51 UTC",
+        "target_model_id": "MOD-UAE-001",
+        "action": "BLOCKED_AND_REDACTED",
+        "violations_count": 3,
+        "detected_types": [
+            "GCC_IBAN",
+            "GCC_PHONE_NUMBER",
+            "UAE_EMIRATES_ID"
+        ],
+        "latency_ms": 0.046,
+        "sanitized_preview": "Verify loan eligibility for Emirati applicant ID [UAE_EMIRATES_ID_REDACTED], phone [GCC_PHONE_NUMBER_REDACTED], IBAN [GCC_IBAN_REDACTED]."
+    },
+    {
+        "timestamp": "2026-12-06 00:29:51 UTC",
+        "target_model_id": "MOD-UAE-001",
+        "action": "BLOCKED_AND_REDACTED",
+        "violations_count": 2,
+        "detected_types": [
+            "EMAIL_ADDRESS",
+            "PASSPORT_NUMBER"
+        ],
+        "latency_ms": 0.077,
+        "sanitized_preview": "Customer contact email is [EMAIL_ADDRESS_REDACTED] and passport [PASSPORT_NUMBER_REDACTED]."
+    },
+    {
+        "timestamp": "2026-12-06 00:29:51 UTC",
+        "target_model_id": "MOD-UAE-001",
+        "action": "ALLOWED_CLEAN",
+        "violations_count": 0,
+        "detected_types": [],
+        "latency_ms": 0.053,
+        "sanitized_preview": "What are the current central bank profit rate guidelines for SME financing in Abu Dhabi?"
+    },
+    {
+        "timestamp": "2026-12-06 11:11:35 UTC",
+        "target_model_id": "MOD-UAE-001",
+        "action": "BLOCKED_AND_REDACTED",
+        "violations_count": 3,
+        "detected_types": [
+            "GCC_IBAN",
+            "UAE_EMIRATES_ID",
+            "GCC_PHONE_NUMBER"
+        ],
+        "latency_ms": 0.037,
+        "sanitized_preview": "Verify loan eligibility for Emirati applicant ID [UAE_EMIRATES_ID_REDACTED], phone [GCC_PHONE_NUMBER_REDACTED], IBAN [GCC_IBAN_REDACTED]."
+    },
+    {
+        "timestamp": "2026-12-06 11:27:08 UTC",
+        "target_model_id": "MOD-UAE-001",
+        "action": "ALLOWED_CLEAN",
+        "violations_count": 0,
+        "detected_types": [],
+        "latency_ms": 0.025,
+        "sanitized_preview": "What are the current central bank profit rate guidelines for SME financing in Abu Dhabi?"
+    },
+    {
+        "timestamp": "2026-12-06 11:27:13 UTC",
+        "target_model_id": "MOD-UAE-001",
+        "action": "BLOCKED_AND_REDACTED",
+        "violations_count": 2,
+        "detected_types": [
+            "EMAIL_ADDRESS",
+            "PASSPORT_NUMBER"
+        ],
+        "latency_ms": 0.042,
+        "sanitized_preview": "Customer contact email is [EMAIL_ADDRESS_REDACTED] and passport [PASSPORT_NUMBER_REDACTED]."
+    },
+    {
+        "timestamp": "2026-12-06 16:16:11 UTC",
+        "target_model_id": "MOD-UAE-001",
+        "action": "BLOCKED_AND_REDACTED",
+        "violations_count": 2,
+        "detected_types": [
+            "UAE_EMIRATES_ID",
+            "GCC_PHONE_NUMBER"
+        ],
+        "latency_ms": 0.03,
+        "sanitized_preview": "My Emirates ID is [UAE_EMIRATES_ID_REDACTED] and mobile is [GCC_PHONE_NUMBER_REDACTED]."
+    },
+    {
+        "timestamp": "2026-12-06 16:16:23 UTC",
+        "target_model_id": "MOD-GCC-002",
+        "action": "BLOCKED_AND_REDACTED",
+        "violations_count": 2,
+        "detected_types": [
+            "UAE_EMIRATES_ID",
+            "GCC_PHONE_NUMBER"
+        ],
+        "latency_ms": 0.025,
+        "sanitized_preview": "My Emirates ID is [UAE_EMIRATES_ID_REDACTED] and mobile is [GCC_PHONE_NUMBER_REDACTED]."
+    },
+    {
+        "timestamp": "2026-12-09 09:20:07 UTC",
+        "target_model_id": "MOD-UAE-001",
+        "action": "BLOCKED_AND_REDACTED",
+        "violations_count": 2,
+        "detected_types": [
+            "GCC_PHONE_NUMBER",
+            "UAE_EMIRATES_ID"
+        ],
+        "latency_ms": 0.03,
+        "sanitized_preview": "My Emirates ID is [UAE_EMIRATES_ID_REDACTED] and mobile is [GCC_PHONE_NUMBER_REDACTED]."
+    },
+    {
+        "timestamp": "2026-12-09 09:20:20 UTC",
+        "target_model_id": "MOD-UAE-001",
+        "action": "BLOCKED_AND_REDACTED",
+        "violations_count": 1,
+        "detected_types": [
+            "UAE_EMIRATES_ID"
+        ],
+        "latency_ms": 0.024,
+        "sanitized_preview": "My Emirates ID is [UAE_EMIRATES_ID_REDACTED] and mobile is."
+    }
+]

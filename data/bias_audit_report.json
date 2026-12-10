@@ -1,0 +1,32 @@
+[
+    {
+        "model_id": "MOD-UAE-001-A",
+        "model_name": "Unmitigated Model (Penalty 0.18)",
+        "privileged_group": "Male",
+        "unprivileged_group": "Female",
+        "privileged_approval_rate_pct": 58.14,
+        "unprivileged_approval_rate_pct": 3.19,
+        "disparate_impact_ratio": 0.055,
+        "threshold_required": 0.8,
+        "demographic_parity_diff": 0.549,
+        "equalized_odds_diff": 0.111,
+        "is_compliant": false,
+        "governance_verdict": "FAIL_BIAS_DETECTED",
+        "audited_at": "2026-12-09 09:18:46 UTC"
+    },
+    {
+        "model_id": "MOD-UAE-001-B",
+        "model_name": "Fairness-Audited Model",
+        "privileged_group": "Male",
+        "unprivileged_group": "Female",
+        "privileged_approval_rate_pct": 60.47,
+        "unprivileged_approval_rate_pct": 56.38,
+        "disparate_impact_ratio": 0.932,
+        "threshold_required": 0.8,
+        "demographic_parity_diff": 0.041,
+        "equalized_odds_diff": 0.102,
+        "is_compliant": true,
+        "governance_verdict": "PASS_FAIRNESS_COMPLIANT",
+        "audited_at": "2026-12-09 09:18:46 UTC"
+    }
+]

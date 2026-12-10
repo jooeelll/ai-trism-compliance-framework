@@ -1,0 +1,161 @@
+{
+    "MOD-UAE-001": {
+        "model_id": "MOD-UAE-001",
+        "model_name": "Retail Credit Risk Classifier",
+        "algorithm": "RandomForestClassifier",
+        "owner_dept": "Abu Dhabi Retail Banking",
+        "training_dataset": "UAE_Credit_Bureau_Anonymized_2025.csv",
+        "data_residency": "UAE-North",
+        "feature_count": 4,
+        "features": [
+            "monthly_income_aed",
+            "debt_to_income",
+            "tenure_months",
+            "credit_utilization"
+        ],
+        "explainability_method": "SHAP TreeExplainer",
+        "pii_anonymized": true,
+        "compliance_score": 100,
+        "sdaia_risk_tier": "LOW",
+        "governance_decision": "APPROVED_FOR_DEPLOYMENT",
+        "violations": [],
+        "registered_at": "2026-12-06 00:30:00 UTC",
+        "audit_hash": "dd1a02e612d6f3fc"
+    },
+    "MOD-GCC-002": {
+        "model_id": "MOD-GCC-002",
+        "model_name": "Unverified Customer Churn Predictor",
+        "algorithm": "GradientBoostingClassifier",
+        "owner_dept": "Marketing Analytics",
+        "training_dataset": "",
+        "data_residency": "US-East-1",
+        "feature_count": 2,
+        "features": [
+            "customer_age",
+            "spend_score"
+        ],
+        "explainability_method": "None",
+        "pii_anonymized": false,
+        "compliance_score": 0,
+        "sdaia_risk_tier": "HIGH",
+        "governance_decision": "BLOCKED_NON_COMPLIANT",
+        "violations": [
+            "Missing verified training dataset lineage.",
+            "Unapproved hosting region 'US-East-1'. Must reside in GCC sovereign cloud.",
+            "No post-hoc explainability method (e.g., SHAP/LIME) configured.",
+            "Training dataset lacks confirmed PII anonymization."
+        ],
+        "registered_at": "2026-12-06 00:30:00 UTC",
+        "audit_hash": "e484d85f5d8ad423"
+    },
+    "MOD-UAE-003": {
+        "model_id": "MOD-UAE-003",
+        "model_name": "Dubai Healthcare Triage Classifier",
+        "algorithm": "LogisticRegression",
+        "owner_dept": "Clinical Decision Support",
+        "training_dataset": "DHA_Anonymized_Vitals_2026.csv",
+        "data_residency": "UAE-North",
+        "feature_count": 4,
+        "features": [
+            "age",
+            "heart_rate",
+            "spo2",
+            "bp_systolic"
+        ],
+        "explainability_method": "SHAP TreeExplainer",
+        "pii_anonymized": true,
+        "compliance_score": 100,
+        "sdaia_risk_tier": "LOW",
+        "governance_decision": "APPROVED_FOR_DEPLOYMENT",
+        "violations": [],
+        "registered_at": "2026-12-06 11:36:30 UTC",
+        "audit_hash": "1f09a2d1398d0a06"
+    },
+    "MOD-UAE-007": {
+        "model_id": "MOD-UAE-007",
+        "model_name": "UAE Retail Credit Scoring Model",
+        "algorithm": "RandomForestClassifier",
+        "owner_dept": "Risk & Compliance Analytics",
+        "training_dataset": "synthetic_uae_loans.csv",
+        "data_residency": "UAE-North",
+        "feature_count": 6,
+        "features": [
+            "applicant_id",
+            "gender",
+            "monthly_income_aed",
+            "credit_score",
+            "debt_to_income",
+            "fair_approved"
+        ],
+        "explainability_method": "SHAP TreeExplainer",
+        "pii_anonymized": true,
+        "compliance_score": 100,
+        "sdaia_risk_tier": "LOW",
+        "governance_decision": "APPROVED_FOR_DEPLOYMENT",
+        "violations": [],
+        "registered_at": "2026-12-06 16:19:45 UTC",
+        "audit_hash": "020dca83c63d8798"
+    },
+    "MOD-UAE-004": {
+        "model_id": "MOD-UAE-004",
+        "model_name": "UAE Loans",
+        "algorithm": "RandomForestClassifier",
+        "owner_dept": "Risk & Compliance Analytics",
+        "training_dataset": "",
+        "data_residency": "UAE-North",
+        "feature_count": 0,
+        "features": [],
+        "explainability_method": "SHAP TreeExplainer",
+        "pii_anonymized": true,
+        "compliance_score": 55,
+        "sdaia_risk_tier": "HIGH",
+        "governance_decision": "BLOCKED_NON_COMPLIANT",
+        "violations": [
+            "Missing verified training dataset lineage.",
+            "Input feature schema is undocumented."
+        ],
+        "registered_at": "2026-12-06 16:23:58 UTC",
+        "audit_hash": "0faf03feb1ef4d34"
+    },
+    "MOD-SAU-001": {
+        "model_id": "MOD-SAU-001",
+        "model_name": "UAE Loans",
+        "algorithm": "RandomForestClassifier",
+        "owner_dept": "Govertnment AI Agent",
+        "training_dataset": "",
+        "data_residency": "UAE-North",
+        "feature_count": 0,
+        "features": [],
+        "explainability_method": "SHAP TreeExplainer",
+        "pii_anonymized": true,
+        "compliance_score": 55,
+        "sdaia_risk_tier": "HIGH",
+        "governance_decision": "BLOCKED_NON_COMPLIANT",
+        "violations": [
+            "Missing verified training dataset lineage.",
+            "Input feature schema is undocumented."
+        ],
+        "registered_at": "2026-12-06 16:31:21 UTC",
+        "audit_hash": "5efbaa407ebb19e1"
+    },
+    "MOD-UAE-101": {
+        "model_id": "MOD-UAE-101",
+        "model_name": "UAE Retail Credit Scoring Model",
+        "algorithm": "",
+        "owner_dept": "",
+        "training_dataset": "synthetic_uae_loans.csv",
+        "data_residency": "UAE-North",
+        "feature_count": 0,
+        "features": [],
+        "explainability_method": "SHAP TreeExplainer",
+        "pii_anonymized": true,
+        "compliance_score": 85,
+        "sdaia_risk_tier": "MEDIUM",
+        "governance_decision": "CONDITIONAL_REVIEW_REQUIRED",
+        "violations": [
+            "Input feature schema is undocumented."
+        ],
+        "registered_at": "2026-12-09 09:17:58 UTC",
+        "audit_hash": "11c4313f13337028"
+    }
+}
